@@ -1,0 +1,74 @@
+[gd_scene load_steps=5 format=3 uid="uid://yg51n5158pxi"]
+
+[ext_resource type="Script" uid="uid://dubo6d7w0m6r4" path="res://player.gd" id="1_4flbx"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4flbx"]
+albedo_color = Color(0.7861406, 0.68764865, 1, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_4flbx"]
+material = SubResource("StandardMaterial3D_4flbx")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_onrkg"]
+
+[node name="Player" type="CharacterBody3D"]
+safe_margin = 0.002
+script = ExtResource("1_4flbx")
+health = null
+walk_speed = null
+run_speed = null
+crouch_speed = null
+stamina = null
+stamina_drain_rate = null
+stamina_regen_rate = null
+camera_sensitivity = null
+fall_acceleration = null
+move_accel = null
+
+[node name="Head" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.00039947033, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+visible = false
+mesh = SubResource("CapsuleMesh_4flbx")
+
+[node name="BoundingBox" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.000351, 0)
+shape = SubResource("CapsuleShape3D_onrkg")
+
+[node name="StairCheckers" type="Node3D" parent="."]
+
+[node name="StairCheck" type="RayCast3D" parent="StairCheckers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, -0.505)
+target_position = Vector3(0, -0.3, 0)
+
+[node name="StairCheck2" type="RayCast3D" parent="StairCheckers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0.505)
+target_position = Vector3(0, -0.3, 0)
+
+[node name="StairCheck3" type="RayCast3D" parent="StairCheckers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.505, 0.3, 0)
+target_position = Vector3(0, -0.3, 0)
+
+[node name="StairCheck4" type="RayCast3D" parent="StairCheckers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.505, 0.3, 0)
+target_position = Vector3(0, -0.3, 0)
+
+[node name="StairCheck5" type="RayCast3D" parent="StairCheckers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.357, 0.3, 0.357)
+target_position = Vector3(0, -0.3, 0)
+
+[node name="StairCheck6" type="RayCast3D" parent="StairCheckers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.357, 0.3, 0.357)
+target_position = Vector3(0, -0.3, 0)
+
+[node name="StairCheck7" type="RayCast3D" parent="StairCheckers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.357, 0.3, -0.357)
+target_position = Vector3(0, -0.3, 0)
+
+[node name="StairCheck8" type="RayCast3D" parent="StairCheckers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.357, 0.3, -0.357)
+target_position = Vector3(0, -0.3, 0)

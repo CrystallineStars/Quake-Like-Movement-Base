@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://wull3q30rihu"]
+
+[ext_resource type="Texture2D" uid="uid://clt10tb2d1w8h" path="res://Assets/Textures/Valve_1m x 1m.png" id="1_p53v4"]
+
+[resource]
+albedo_texture = ExtResource("1_p53v4")
+uv1_triplanar = true

@@ -1,0 +1,163 @@
+[gd_scene load_steps=22 format=3 uid="uid://cad3kf4rn7lp"]
+
+[ext_resource type="ArrayMesh" uid="uid://dluorxif2v1j8" path="res://Assets/Models/Test/Test Stairs.obj" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://yg51n5158pxi" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="Material" uid="uid://b64vqm2a0q2fr" path="res://Assets/Materials/test_stairs.tres" id="2_1bvp3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7dm0k"]
+size = Vector3(50, 1, 50)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ig7tw"]
+size = Vector3(50, 1, 50)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ig7tw"]
+size = Vector3(12, 5, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0xm2m"]
+albedo_color = Color(0.49602902, 0.25159398, 0.2825013, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_h2yge"]
+material = SubResource("StandardMaterial3D_0xm2m")
+size = Vector3(12, 5, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0xm2m"]
+size = Vector3(2, 2, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h2yge"]
+albedo_color = Color(0.1642786, 0.31176907, 0.6445381, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1bvp3"]
+material = SubResource("StandardMaterial3D_h2yge")
+size = Vector3(2, 2, 2)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_h2yge"]
+data = PackedVector3Array(-1.5, 0.19999999, -0.5, -1.25, 0.19999999, -0.5, -1.5, 0.19999999, 0.5, -1.5, 0.19999999, 0.5, -1.25, 0.19999999, -0.5, -1.25, 0.19999999, 0.5, -1.25, 0.19999999, 0.5, -1.25, 0, 0.5, -1.5, 0.19999999, 0.5, -1.5, 0.19999999, 0.5, -1.25, 0, 0.5, -1.5, 0, 0.5, -1.5, 0.19999999, 0.5, -1.5, 0, 0.5, -1.5, 0.19999999, -0.5, -1.5, 0.19999999, -0.5, -1.5, 0, 0.5, -1.5, 0, -0.5, -1.25, 0, -0.5, -1.5, 0, -0.5, -1.25, 0, 0.5, -1.25, 0, 0.5, -1.5, 0, -0.5, -1.5, 0, 0.5, -1.25, 0.19999999, -0.5, -1.25, 0, -0.5, -1.25, 0.19999999, 0.5, -1.25, 0.19999999, 0.5, -1.25, 0, -0.5, -1.25, 0, 0.5, -1.5, 0.19999999, -0.5, -1.5, 0, -0.5, -1.25, 0.19999999, -0.5, -1.25, 0.19999999, -0.5, -1.5, 0, -0.5, -1.25, 0, -0.5, -1.25, 0.39999998, -0.5, -1, 0.39999998, -0.5, -1.25, 0.39999998, 0.5, -1.25, 0.39999998, 0.5, -1, 0.39999998, -0.5, -1, 0.39999998, 0.5, -1, 0.39999998, 0.5, -1, 0, 0.5, -1.25, 0.39999998, 0.5, -1.25, 0.39999998, 0.5, -1, 0, 0.5, -1.25, 0, 0.5, -1.25, 0.39999998, 0.5, -1.25, 0, 0.5, -1.25, 0.39999998, -0.5, -1.25, 0.39999998, -0.5, -1.25, 0, 0.5, -1.25, 0, -0.5, -1, 0, -0.5, -1.25, 0, -0.5, -1, 0, 0.5, -1, 0, 0.5, -1.25, 0, -0.5, -1.25, 0, 0.5, -1, 0.39999998, -0.5, -1, 0, -0.5, -1, 0.39999998, 0.5, -1, 0.39999998, 0.5, -1, 0, -0.5, -1, 0, 0.5, -1.25, 0.39999998, -0.5, -1.25, 0, -0.5, -1, 0.39999998, -0.5, -1, 0.39999998, -0.5, -1.25, 0, -0.5, -1, 0, -0.5, -1, 0.59999996, -0.5, -0.75, 0.59999996, -0.5, -1, 0.59999996, 0.5, -1, 0.59999996, 0.5, -0.75, 0.59999996, -0.5, -0.75, 0.59999996, 0.5, -0.75, 0.59999996, 0.5, -0.75, 0, 0.5, -1, 0.59999996, 0.5, -1, 0.59999996, 0.5, -0.75, 0, 0.5, -1, 0, 0.5, -1, 0.59999996, 0.5, -1, 0, 0.5, -1, 0.59999996, -0.5, -1, 0.59999996, -0.5, -1, 0, 0.5, -1, 0, -0.5, -0.75, 0, -0.5, -1, 0, -0.5, -0.75, 0, 0.5, -0.75, 0, 0.5, -1, 0, -0.5, -1, 0, 0.5, -0.75, 0.59999996, -0.5, -0.75, 0, -0.5, -0.75, 0.59999996, 0.5, -0.75, 0.59999996, 0.5, -0.75, 0, -0.5, -0.75, 0, 0.5, -1, 0.59999996, -0.5, -1, 0, -0.5, -0.75, 0.59999996, -0.5, -0.75, 0.59999996, -0.5, -1, 0, -0.5, -0.75, 0, -0.5, -0.75, 0.79999995, -0.5, -0.5, 0.79999995, -0.5, -0.75, 0.79999995, 0.5, -0.75, 0.79999995, 0.5, -0.5, 0.79999995, -0.5, -0.5, 0.79999995, 0.5, -0.5, 0.79999995, 0.5, -0.5, 0, 0.5, -0.75, 0.79999995, 0.5, -0.75, 0.79999995, 0.5, -0.5, 0, 0.5, -0.75, 0, 0.5, -0.75, 0.79999995, 0.5, -0.75, 0, 0.5, -0.75, 0.79999995, -0.5, -0.75, 0.79999995, -0.5, -0.75, 0, 0.5, -0.75, 0, -0.5, -0.5, 0, -0.5, -0.75, 0, -0.5, -0.5, 0, 0.5, -0.5, 0, 0.5, -0.75, 0, -0.5, -0.75, 0, 0.5, -0.5, 0.79999995, -0.5, -0.5, 0, -0.5, -0.5, 0.79999995, 0.5, -0.5, 0.79999995, 0.5, -0.5, 0, -0.5, -0.5, 0, 0.5, -0.75, 0.79999995, -0.5, -0.75, 0, -0.5, -0.5, 0.79999995, -0.5, -0.5, 0.79999995, -0.5, -0.75, 0, -0.5, -0.5, 0, -0.5, -0.5, 1, -0.5, -0.25, 1, -0.5, -0.5, 1, 0.5, -0.5, 1, 0.5, -0.25, 1, -0.5, -0.25, 1, 0.5, -0.25, 1, 0.5, -0.25, 0, 0.5, -0.5, 1, 0.5, -0.5, 1, 0.5, -0.25, 0, 0.5, -0.5, 0, 0.5, -0.5, 1, 0.5, -0.5, 0, 0.5, -0.5, 1, -0.5, -0.5, 1, -0.5, -0.5, 0, 0.5, -0.5, 0, -0.5, -0.25, 0, -0.5, -0.5, 0, -0.5, -0.25, 0, 0.5, -0.25, 0, 0.5, -0.5, 0, -0.5, -0.5, 0, 0.5, -0.25, 1, -0.5, -0.25, 0, -0.5, -0.25, 1, 0.5, -0.25, 1, 0.5, -0.25, 0, -0.5, -0.25, 0, 0.5, -0.5, 1, -0.5, -0.5, 0, -0.5, -0.25, 1, -0.5, -0.25, 1, -0.5, -0.5, 0, -0.5, -0.25, 0, -0.5, -0.25, 1.1999999, -0.5, 0, 1.1999999, -0.5, -0.25, 1.1999999, 0.5, -0.25, 1.1999999, 0.5, 0, 1.1999999, -0.5, 0, 1.1999999, 0.5, 0, 1.1999999, 0.5, 0, 0, 0.5, -0.25, 1.1999999, 0.5, -0.25, 1.1999999, 0.5, 0, 0, 0.5, -0.25, 0, 0.5, -0.25, 1.1999999, 0.5, -0.25, 0, 0.5, -0.25, 1.1999999, -0.5, -0.25, 1.1999999, -0.5, -0.25, 0, 0.5, -0.25, 0, -0.5, 0, 0, -0.5, -0.25, 0, -0.5, 0, 0, 0.5, 0, 0, 0.5, -0.25, 0, -0.5, -0.25, 0, 0.5, 0, 1.1999999, -0.5, 0, 0, -0.5, 0, 1.1999999, 0.5, 0, 1.1999999, 0.5, 0, 0, -0.5, 0, 0, 0.5, -0.25, 1.1999999, -0.5, -0.25, 0, -0.5, 0, 1.1999999, -0.5, 0, 1.1999999, -0.5, -0.25, 0, -0.5, 0, 0, -0.5, 0, 1.4, -0.5, 0.25, 1.4, -0.5, 0, 1.4, 0.5, 0, 1.4, 0.5, 0.25, 1.4, -0.5, 0.25, 1.4, 0.5, 0.25, 1.4, 0.5, 0.25, 0, 0.5, 0, 1.4, 0.5, 0, 1.4, 0.5, 0.25, 0, 0.5, 0, 0, 0.5, 0, 1.4, 0.5, 0, 0, 0.5, 0, 1.4, -0.5, 0, 1.4, -0.5, 0, 0, 0.5, 0, 0, -0.5, 0.25, 0, -0.5, 0, 0, -0.5, 0.25, 0, 0.5, 0.25, 0, 0.5, 0, 0, -0.5, 0, 0, 0.5, 0.25, 1.4, -0.5, 0.25, 0, -0.5, 0.25, 1.4, 0.5, 0.25, 1.4, 0.5, 0.25, 0, -0.5, 0.25, 0, 0.5, 0, 1.4, -0.5, 0, 0, -0.5, 0.25, 1.4, -0.5, 0.25, 1.4, -0.5, 0, 0, -0.5, 0.25, 0, -0.5, 0.25, 1.5999999, -0.5, 0.5, 1.5999999, -0.5, 0.25, 1.5999999, 0.5, 0.25, 1.5999999, 0.5, 0.5, 1.5999999, -0.5, 0.5, 1.5999999, 0.5, 0.5, 1.5999999, 0.5, 0.5, 0, 0.5, 0.25, 1.5999999, 0.5, 0.25, 1.5999999, 0.5, 0.5, 0, 0.5, 0.25, 0, 0.5, 0.25, 1.5999999, 0.5, 0.25, 0, 0.5, 0.25, 1.5999999, -0.5, 0.25, 1.5999999, -0.5, 0.25, 0, 0.5, 0.25, 0, -0.5, 0.5, 0, -0.5, 0.25, 0, -0.5, 0.5, 0, 0.5, 0.5, 0, 0.5, 0.25, 0, -0.5, 0.25, 0, 0.5, 0.5, 1.5999999, -0.5, 0.5, 0, -0.5, 0.5, 1.5999999, 0.5, 0.5, 1.5999999, 0.5, 0.5, 0, -0.5, 0.5, 0, 0.5, 0.25, 1.5999999, -0.5, 0.25, 0, -0.5, 0.5, 1.5999999, -0.5, 0.5, 1.5999999, -0.5, 0.25, 0, -0.5, 0.5, 0, -0.5, 0.5, 1.8, -0.5, 0.75, 1.8, -0.5, 0.5, 1.8, 0.5, 0.5, 1.8, 0.5, 0.75, 1.8, -0.5, 0.75, 1.8, 0.5, 0.75, 1.8, 0.5, 0.75, 0, 0.5, 0.5, 1.8, 0.5, 0.5, 1.8, 0.5, 0.75, 0, 0.5, 0.5, 0, 0.5, 0.5, 1.8, 0.5, 0.5, 0, 0.5, 0.5, 1.8, -0.5, 0.5, 1.8, -0.5, 0.5, 0, 0.5, 0.5, 0, -0.5, 0.75, 0, -0.5, 0.5, 0, -0.5, 0.75, 0, 0.5, 0.75, 0, 0.5, 0.5, 0, -0.5, 0.5, 0, 0.5, 0.75, 1.8, -0.5, 0.75, 0, -0.5, 0.75, 1.8, 0.5, 0.75, 1.8, 0.5, 0.75, 0, -0.5, 0.75, 0, 0.5, 0.5, 1.8, -0.5, 0.5, 0, -0.5, 0.75, 1.8, -0.5, 0.75, 1.8, -0.5, 0.5, 0, -0.5, 0.75, 0, -0.5, 0.75, 2, -0.5, 1, 2, -0.5, 0.75, 2, 0.5, 0.75, 2, 0.5, 1, 2, -0.5, 1, 2, 0.5, 1, 2, 0.5, 1, 0, 0.5, 0.75, 2, 0.5, 0.75, 2, 0.5, 1, 0, 0.5, 0.75, 0, 0.5, 0.75, 2, 0.5, 0.75, 0, 0.5, 0.75, 2, -0.5, 0.75, 2, -0.5, 0.75, 0, 0.5, 0.75, 0, -0.5, 1, 0, -0.5, 0.75, 0, -0.5, 1, 0, 0.5, 1, 0, 0.5, 0.75, 0, -0.5, 0.75, 0, 0.5, 1, 2, -0.5, 1, 0, -0.5, 1, 2, 0.5, 1, 2, 0.5, 1, 0, -0.5, 1, 0, 0.5, 0.75, 2, -0.5, 0.75, 0, -0.5, 1, 2, -0.5, 1, 2, -0.5, 0.75, 0, -0.5, 1, 0, -0.5, 1, 2.2, -0.5, 1.25, 2.2, -0.5, 1, 2.2, 0.5, 1, 2.2, 0.5, 1.25, 2.2, -0.5, 1.25, 2.2, 0.5, 1.25, 2.2, 0.5, 1.25, 0, 0.5, 1, 2.2, 0.5, 1, 2.2, 0.5, 1.25, 0, 0.5, 1, 0, 0.5, 1, 2.2, 0.5, 1, 0, 0.5, 1, 2.2, -0.5, 1, 2.2, -0.5, 1, 0, 0.5, 1, 0, -0.5, 1.25, 0, -0.5, 1, 0, -0.5, 1.25, 0, 0.5, 1.25, 0, 0.5, 1, 0, -0.5, 1, 0, 0.5, 1.25, 2.2, -0.5, 1.25, 0, -0.5, 1.25, 2.2, 0.5, 1.25, 2.2, 0.5, 1.25, 0, -0.5, 1.25, 0, 0.5, 1, 2.2, -0.5, 1, 0, -0.5, 1.25, 2.2, -0.5, 1.25, 2.2, -0.5, 1, 0, -0.5, 1.25, 0, -0.5, 1.25, 2.3999999, -0.5, 1.5, 2.3999999, -0.5, 1.25, 2.3999999, 0.5, 1.25, 2.3999999, 0.5, 1.5, 2.3999999, -0.5, 1.5, 2.3999999, 0.5, 1.5, 2.3999999, 0.5, 1.5, 0, 0.5, 1.25, 2.3999999, 0.5, 1.25, 2.3999999, 0.5, 1.5, 0, 0.5, 1.25, 0, 0.5, 1.25, 2.3999999, 0.5, 1.25, 0, 0.5, 1.25, 2.3999999, -0.5, 1.25, 2.3999999, -0.5, 1.25, 0, 0.5, 1.25, 0, -0.5, 1.5, 0, -0.5, 1.25, 0, -0.5, 1.5, 0, 0.5, 1.5, 0, 0.5, 1.25, 0, -0.5, 1.25, 0, 0.5, 1.5, 2.3999999, -0.5, 1.5, 0, -0.5, 1.5, 2.3999999, 0.5, 1.5, 2.3999999, 0.5, 1.5, 0, -0.5, 1.5, 0, 0.5, 1.25, 2.3999999, -0.5, 1.25, 0, -0.5, 1.5, 2.3999999, -0.5, 1.5, 2.3999999, -0.5, 1.25, 0, -0.5, 1.5, 0, -0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_h2yge"]
+points = PackedVector3Array(-0.25, 0, -0.5, -0.25, 0, 0.5, 3, 0, 0.5, 3, 0, -0.5, 3, 2.6, -0.5, 3, 2.6, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_ig7tw"]
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 0.80784315, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_0xm2m"]
+noise_type = 3
+seed = 2
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_h2yge"]
+noise = SubResource("FastNoiseLite_0xm2m")
+color_ramp = SubResource("Gradient_ig7tw")
+seamless = true
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1bvp3"]
+sky_top_color = Color(0.3144242, 0.3795017, 0.49874377, 1)
+sky_horizon_color = Color(0.69093496, 0.6549546, 0.53361255, 1)
+sky_cover = SubResource("NoiseTexture2D_h2yge")
+
+[sub_resource type="Sky" id="Sky_lquwl"]
+sky_material = SubResource("ProceduralSkyMaterial_1bvp3")
+
+[sub_resource type="Environment" id="Environment_7mycd"]
+background_mode = 2
+sky = SubResource("Sky_lquwl")
+ambient_light_color = Color(0.47695285, 0.6766117, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lquwl"]
+size = Vector3(3, 2.6, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h2yge"]
+size = Vector3(3, 2.6, 3)
+
+[node name="Main" type="Node3D"]
+
+[node name="Ground" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("BoxShape3D_7dm0k")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+mesh = SubResource("BoxMesh_ig7tw")
+skeleton = NodePath("")
+
+[node name="Wall" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2.5, -5.5)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wall"]
+shape = SubResource("BoxShape3D_ig7tw")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Wall"]
+mesh = SubResource("BoxMesh_h2yge")
+
+[node name="Wall2" type="StaticBody3D" parent="."]
+transform = Transform3D(-2.1855694e-08, 0, 1, 0, 1, 0, -0.5, 0, -4.371139e-08, -11.5, 2.5, -9)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wall2"]
+shape = SubResource("BoxShape3D_ig7tw")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Wall2"]
+mesh = SubResource("BoxMesh_h2yge")
+
+[node name="Cube" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1, 6)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube"]
+shape = SubResource("BoxShape3D_0xm2m")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Cube"]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("BoxMesh_1bvp3")
+
+[node name="Stairs" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 0, 6.5)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Stairs"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 0)
+mesh = ExtResource("1_h2yge")
+surface_material_override/0 = ExtResource("2_1bvp3")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Stairs"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 1)
+mesh = ExtResource("1_h2yge")
+surface_material_override/0 = ExtResource("2_1bvp3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stairs"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 0)
+shape = SubResource("ConcavePolygonShape3D_h2yge")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Stairs"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
+shape = SubResource("ConvexPolygonShape3D_h2yge")
+
+[node name="Player" parent="." instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+floor_constant_speed = true
+health = 100
+walk_speed = 1.75
+run_speed = 3.5
+crouch_speed = 1.0
+stamina = 100.0
+stamina_drain_rate = 5.0
+stamina_regen_rate = 10.0
+camera_sensitivity = 1
+fall_acceleration = 9.8
+move_accel = 20.0
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.8660254, -0.27231956, 0.41933525, 0, 0.8386707, 0.5446392, -0.5000001, -0.47167143, 0.7263101, 2, 6, 5.5)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_7mycd")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 1.3, 6.5)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
+mesh = SubResource("BoxMesh_lquwl")
+surface_material_override/0 = ExtResource("2_1bvp3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
+shape = SubResource("BoxShape3D_h2yge")

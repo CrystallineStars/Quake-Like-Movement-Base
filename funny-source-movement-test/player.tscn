@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://yg51n5158pxi"]
+
+[ext_resource type="Script" uid="uid://dubo6d7w0m6r4" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="AudioStream" uid="uid://dajnasoflb421" path="res://Resources/Sounds/Player/old-roblox-jump-(made-by-oliverleader08)-made-with-Voicemod.mp3" id="2_onrkg"]
+[ext_resource type="PackedScene" uid="uid://b1ixxxj7jddj0" path="res://degub_hud.tscn" id="3_i3pqv"]
+[ext_resource type="AudioStream" uid="uid://cmyvu0tuak2ma" path="res://Resources/Sounds/Player/action_falling.mp3" id="3_sweqy"]
+[ext_resource type="AudioStream" uid="uid://m12hxlmnedoo" path="res://Resources/Sounds/Player/orginal-roblox-land-sound.mp3" id="4_2hs0m"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4flbx"]
+albedo_color = Color(0.7861406, 0.68764865, 1, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_4flbx"]
+material = SubResource("StandardMaterial3D_4flbx")
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_sweqy"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1549403883]
+floor_constant_speed = true
+safe_margin = 0.002
+script = ExtResource("1_4flbx")
+
+[node name="Head" type="Node3D" parent="." unique_id=1702033472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="CameraSmooth" type="Node3D" parent="Head" unique_id=2119848833]
+
+[node name="Camera3D" type="Camera3D" parent="Head/CameraSmooth" unique_id=1952660796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.00039947033, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1503114034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+cast_shadow = 0
+mesh = SubResource("CapsuleMesh_4flbx")
+
+[node name="BoundingBox" type="CollisionShape3D" parent="." unique_id=551239425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.000351, 0)
+shape = SubResource("CylinderShape3D_sweqy")
+
+[node name="JumpSound" type="AudioStreamPlayer3D" parent="." unique_id=479149295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+stream = ExtResource("2_onrkg")
+volume_db = -10.0
+max_db = 0.0
+max_distance = 2.0
+
+[node name="FallSound" type="AudioStreamPlayer3D" parent="." unique_id=93239528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+stream = ExtResource("3_sweqy")
+max_distance = 2.0
+
+[node name="LandSound" type="AudioStreamPlayer3D" parent="." unique_id=763653240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+stream = ExtResource("4_2hs0m")
+max_distance = 2.0
+
+[node name="UncrouchCheck" type="RayCast3D" parent="." unique_id=81461156]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 1.25, 0)
+target_position = Vector3(0, -0.75, 0)
+
+[node name="StairsUpCheck" type="RayCast3D" parent="." unique_id=1215222347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, -0.505)
+target_position = Vector3(0, -0.35, 0)
+
+[node name="StairsDownCheck" type="RayCast3D" parent="." unique_id=988817509]
+target_position = Vector3(0, -0.55, 0)
+
+[node name="DegubHUD" parent="." unique_id=545130224 instance=ExtResource("3_i3pqv")]
+
+[connection signal="send_player_movement" from="." to="DegubHUD" method="_on_player_send_player_movement"]

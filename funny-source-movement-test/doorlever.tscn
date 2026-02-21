@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dygmb0jlf7ph4"]
+
+[ext_resource type="ArrayMesh" uid="uid://bsy4ijta1uy5b" path="res://Assets/Models/Test/test_doorlever01.obj" id="1_bd20p"]
+[ext_resource type="ArrayMesh" uid="uid://dmc2kf11emeq8" path="res://Assets/Models/Test/test_doorlever02.obj" id="2_64jyw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x6ksg"]
+size = Vector3(0.305, 0.502655, 0.25177002)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bd20p"]
+size = Vector3(0.345, 0.6, 0.4)
+
+[node name="Lever" type="StaticBody3D" unique_id=2052452884]
+
+[node name="TestDoorlever01" type="MeshInstance3D" parent="." unique_id=2108293693]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
+mesh = ExtResource("1_bd20p")
+
+[node name="TestDoorlever02" type="MeshInstance3D" parent="." unique_id=2139957900]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
+mesh = ExtResource("2_64jyw")
+
+[node name="CollisionBox" type="CollisionShape3D" parent="." unique_id=1549229094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0975, 7.6293945e-05, 0.000579834)
+shape = SubResource("BoxShape3D_x6ksg")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1261253567]
+
+[node name="InteractBox" type="CollisionShape3D" parent="Area3D" unique_id=1479004654]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11749999, 0, 0)
+shape = SubResource("BoxShape3D_bd20p")

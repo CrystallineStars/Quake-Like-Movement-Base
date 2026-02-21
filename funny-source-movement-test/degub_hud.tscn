@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://b1ixxxj7jddj0"]
+
+[ext_resource type="Script" uid="uid://c1ti76gj2gr7r" path="res://degub_hud.gd" id="1_ros5d"]
+
+[node name="DegubHUD" type="Control" unique_id=545130224]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ros5d")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2020487892]
+layout_mode = 0
+offset_right = 282.0
+offset_bottom = 95.0
+color = Color(0, 0, 0, 0.27058825)
+
+[node name="Labels" type="Control" parent="ColorRect" unique_id=653610479]
+anchors_preset = 0
+offset_left = 6.0
+offset_top = 4.0
+offset_right = 58.0
+offset_bottom = 91.0
+
+[node name="PosLabel" type="RichTextLabel" parent="ColorRect/Labels" unique_id=1346926758]
+layout_mode = 0
+offset_right = 55.0
+offset_bottom = 19.0
+theme_override_font_sizes/normal_font_size = 12
+text = "Position:"
+
+[node name="VelLabel" type="RichTextLabel" parent="ColorRect/Labels" unique_id=36963755]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 33.0
+offset_right = 57.0
+offset_bottom = 56.0
+theme_override_font_sizes/normal_font_size = 12
+text = "Velocity:"
+
+[node name="SpeedLabel" type="RichTextLabel" parent="ColorRect/Labels" unique_id=1819460973]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 65.0
+offset_right = 57.0
+offset_bottom = 88.0
+theme_override_font_sizes/normal_font_size = 12
+text = "Speed:"
+
+[node name="Values" type="Control" parent="ColorRect" unique_id=1636286002]
+anchors_preset = 0
+offset_left = 66.0
+offset_top = 5.0
+offset_right = 278.0
+offset_bottom = 90.0
+
+[node name="Position" type="RichTextLabel" parent="ColorRect/Values" unique_id=705443831]
+layout_mode = 0
+offset_right = 159.0
+offset_bottom = 24.0
+theme_override_font_sizes/normal_font_size = 12
+text = "0.0"
+scroll_active = false
+
+[node name="Velocity" type="RichTextLabel" parent="ColorRect/Values" unique_id=729598329]
+layout_mode = 0
+offset_top = 33.0
+offset_right = 158.0
+offset_bottom = 57.0
+theme_override_font_sizes/normal_font_size = 12
+text = "0.0"
+scroll_active = false
+
+[node name="Speed" type="RichTextLabel" parent="ColorRect/Values" unique_id=1439624538]
+layout_mode = 0
+offset_top = 65.0
+offset_right = 159.0
+offset_bottom = 89.0
+theme_override_font_sizes/normal_font_size = 12
+text = "0.0"
+scroll_active = false
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1805316132]
+layout_mode = 0
+offset_left = 1098.0
+offset_right = 1152.0
+offset_bottom = 13.0
+color = Color(0, 0, 0, 0.27058825)
+
+[node name="FPSLabel" type="RichTextLabel" parent="ColorRect2" unique_id=847850455]
+layout_mode = 0
+offset_left = 2.0
+offset_right = 51.0
+offset_bottom = 13.0
+theme_override_colors/default_color = Color(0.20611724, 0.9619164, 1.1551381e-06, 1)
+theme_override_font_sizes/normal_font_size = 8
+text = "Glup"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
