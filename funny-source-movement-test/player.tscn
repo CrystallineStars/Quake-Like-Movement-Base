@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://b1ixxxj7jddj0" path="res://degub_hud.tscn" id="3_i3pqv"]
 [ext_resource type="AudioStream" uid="uid://cmyvu0tuak2ma" path="res://Resources/Sounds/Player/action_falling.mp3" id="3_sweqy"]
 [ext_resource type="AudioStream" uid="uid://m12hxlmnedoo" path="res://Resources/Sounds/Player/orginal-roblox-land-sound.mp3" id="4_2hs0m"]
+[ext_resource type="AudioStream" uid="uid://b1c5uph4n0yq7" path="res://Resources/Sounds/Player/action_footsteps_plastic.mp3" id="5_2hs0m"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4flbx"]
 albedo_color = Color(0.7861406, 0.68764865, 1, 1)
@@ -12,7 +13,8 @@ albedo_color = Color(0.7861406, 0.68764865, 1, 1)
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_4flbx"]
 material = SubResource("StandardMaterial3D_4flbx")
 
-[sub_resource type="CylinderShape3D" id="CylinderShape3D_sweqy"]
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_2hs0m"]
+radius = 0.25
 
 [node name="Player" type="CharacterBody3D" unique_id=1549403883]
 floor_constant_speed = true
@@ -34,28 +36,31 @@ mesh = SubResource("CapsuleMesh_4flbx")
 
 [node name="BoundingBox" type="CollisionShape3D" parent="." unique_id=551239425]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.000351, 0)
-shape = SubResource("CylinderShape3D_sweqy")
+shape = SubResource("CylinderShape3D_2hs0m")
 
 [node name="JumpSound" type="AudioStreamPlayer3D" parent="." unique_id=479149295]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 stream = ExtResource("2_onrkg")
 volume_db = -10.0
 max_db = 0.0
-max_distance = 2.0
+max_distance = 10.0
 
 [node name="FallSound" type="AudioStreamPlayer3D" parent="." unique_id=93239528]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 stream = ExtResource("3_sweqy")
-max_distance = 2.0
+max_distance = 10.0
 
 [node name="LandSound" type="AudioStreamPlayer3D" parent="." unique_id=763653240]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 stream = ExtResource("4_2hs0m")
-max_distance = 2.0
+max_distance = 10.0
 
-[node name="UncrouchCheck" type="RayCast3D" parent="." unique_id=81461156]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 1.25, 0)
-target_position = Vector3(0, -0.75, 0)
+[node name="WalkSound" type="AudioStreamPlayer3D" parent="." unique_id=529076632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+stream = ExtResource("5_2hs0m")
+volume_db = 5.0
+pitch_scale = 2.0
+max_distance = 10.0
 
 [node name="StairsUpCheck" type="RayCast3D" parent="." unique_id=1215222347]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, -0.505)

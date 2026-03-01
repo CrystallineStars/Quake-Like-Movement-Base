@@ -34,20 +34,29 @@ text = "Position:"
 [node name="VelLabel" type="RichTextLabel" parent="ColorRect/Labels" unique_id=36963755]
 layout_mode = 0
 offset_left = 1.0
-offset_top = 33.0
+offset_top = 19.0
 offset_right = 57.0
-offset_bottom = 56.0
+offset_bottom = 42.0
 theme_override_font_sizes/normal_font_size = 12
 text = "Velocity:"
 
 [node name="SpeedLabel" type="RichTextLabel" parent="ColorRect/Labels" unique_id=1819460973]
 layout_mode = 0
 offset_left = 1.0
-offset_top = 65.0
+offset_top = 40.0
 offset_right = 57.0
-offset_bottom = 88.0
+offset_bottom = 63.0
 theme_override_font_sizes/normal_font_size = 12
 text = "Speed:"
+
+[node name="RealVelLabel" type="RichTextLabel" parent="ColorRect/Labels" unique_id=1484214673]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 59.0
+offset_right = 57.0
+offset_bottom = 82.0
+theme_override_font_sizes/normal_font_size = 12
+text = "Real Vel:"
 
 [node name="Values" type="Control" parent="ColorRect" unique_id=1636286002]
 anchors_preset = 0
@@ -66,18 +75,27 @@ scroll_active = false
 
 [node name="Velocity" type="RichTextLabel" parent="ColorRect/Values" unique_id=729598329]
 layout_mode = 0
-offset_top = 33.0
+offset_top = 19.0
 offset_right = 158.0
-offset_bottom = 57.0
+offset_bottom = 43.0
 theme_override_font_sizes/normal_font_size = 12
 text = "0.0"
 scroll_active = false
 
 [node name="Speed" type="RichTextLabel" parent="ColorRect/Values" unique_id=1439624538]
 layout_mode = 0
-offset_top = 65.0
+offset_top = 40.0
 offset_right = 159.0
-offset_bottom = 89.0
+offset_bottom = 64.0
+theme_override_font_sizes/normal_font_size = 12
+text = "0.0"
+scroll_active = false
+
+[node name="RealVel" type="RichTextLabel" parent="ColorRect/Values" unique_id=1038148772]
+layout_mode = 0
+offset_top = 59.0
+offset_right = 159.0
+offset_bottom = 83.0
 theme_override_font_sizes/normal_font_size = 12
 text = "0.0"
 scroll_active = false
